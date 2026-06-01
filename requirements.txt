@@ -1,0 +1,3 @@
+demucs
+audio-separator[gpu]
+huggingface_hub
